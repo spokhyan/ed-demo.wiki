@@ -29,3 +29,24 @@ Attempt update of zsh profile...
 Updated existing /Users/santoshpokhyan/.zshrc
 
 curl -s "https://get.sdkman.io" | bash 
+
+source "/Users/santoshpokhyan/.sdkman/bin/sdkman-init.sh"
+
+sdk version
+
+sdk install springboot
+
+check installed springbok by running below command
+
+ls ~/.sdkman/candidates/springboot
+output - 
+2.7.5	current
+
+
+Install Spring cloud cli by running below command 
+
+
+spring install org.springframework.cloud:spring-cloud-cli:2.2.0.BUILD-SNAPSHOT
+Installing into: /Users/santoshpokhyan/.sdkman/candidates/springboot/2.7.5/lib/ext
+Resolving dependencies...
+
