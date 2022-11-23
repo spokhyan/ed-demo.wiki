@@ -13,3 +13,5 @@ Create a Kafka-admin module -
             <artifactId>spring-kafka</artifactId>
         </dependency>` 
 2. Add Spring AOP RetryTemplate to check existence of topics. Refer to [RetryTemplate](https://docs.spring.io/spring-retry/docs/api/current/org/springframework/retry/support/RetryTemplate.html)
+
+
