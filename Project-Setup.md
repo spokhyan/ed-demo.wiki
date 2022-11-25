@@ -50,3 +50,8 @@ spring install org.springframework.cloud:spring-cloud-cli:2.2.0.BUILD-SNAPSHOT
 Installing into: /Users/santoshpokhyan/.sdkman/candidates/springboot/2.7.5/lib/ext
 Resolving dependencies...
 
+
+spring encrypt <password> --key <'key'>
+
+spring decrypt <encrypted key> --key <'key'>
+
