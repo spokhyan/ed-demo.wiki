@@ -13,3 +13,13 @@ git push -u origin master
  git remote add origin https://github.com/spokhyan/spring-cloud-config-server-repo.git
 git branch -M master
 git push -u origin master
+
+
+For setting up to new computer, follow these steps -
+
+create a folder for config repo files such as "config-server-repo"
+git init ( this will create master branch by default)
+git remote add origin https://github.com/spokhyan/spring-cloud-config-server-repo.git
+if github creates main branch as default instead of master, run below command
+git branch -M master
+git pull origin master
