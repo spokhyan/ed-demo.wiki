@@ -18,6 +18,7 @@ git push -u origin master
 For setting up to new computer, follow these steps -
 
 create a folder for config repo files such as "config-server-repo"
+if this folder was created as part of cloning ed-demo repo then run rm *.* to remove all untracked files.
 git init ( this will create master branch by default)
 git remote add origin https://github.com/spokhyan/spring-cloud-config-server-repo.git
 if github creates main branch as default instead of master, run below command
